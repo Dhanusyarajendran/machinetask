@@ -29,7 +29,7 @@ const Header = () => {
         </div>
 
           <div>
-        <img src={vector} alt="vector" className="vector-img" />
+        <img src={vector} alt="vector" className="vector-img" />   
         </div>
 
         </div>
