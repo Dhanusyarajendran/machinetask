@@ -1,0 +1,45 @@
+.bank-card{
+    width: 238px;
+height: 211px;
+opacity: 1;
+gap: 30px;
+border-radius: 14px;
+padding: 24px;
+background-color: #EEF8F2;
+margin: 40px 0px;
+}
+
+.homeimg_icon{
+    width: 64px;
+    width: 64px;
+    margin-right: 102px;
+}
+
+.leftarrow_icon{
+    width: 24px;
+    height: 24px;
+}
+
+.account-number{
+    font-family: Gilroy;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 24px;
+color: #42794A;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+margin-top: 14px;
+}
+
+.bank-info{
+    
+font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+color: #999999;
+line-height: 100%;
+letter-spacing: 0%;
+
+}

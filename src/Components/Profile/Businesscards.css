@@ -1,0 +1,58 @@
+
+.services-container{
+    width: 490px;
+height: 225px;
+opacity: 1;
+gap: 16px;
+border-radius: 16px;
+border-width: 1px;
+padding-top: 24px;
+padding-right: 32px;
+padding-bottom: 24px;
+padding-left: 32px;
+border: 1px solid #EEEEEE;
+}
+
+.services-list{
+    display: flex;
+}  
+
+.service-icon{
+    width: 120px;
+    height: 120px;
+}
+
+.service-label{
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+color: #252525;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+margin-right: 14px;
+  text-align: center;
+  word-break: break-word;
+  max-width: 100px;
+      width: 68px;
+    text-align: center;
+    margin-left: 27px;
+    padding-bottom: 24px;
+}
+
+.services-title{
+    font-family: Gilroy;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 14px;
+color: #999999;
+line-height: 16px;
+letter-spacing: 12%;
+text-transform: uppercase;
+
+}
+
+.d-flex {
+  display: flex;
+  gap: 16px;
+}

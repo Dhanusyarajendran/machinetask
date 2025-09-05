@@ -1,0 +1,255 @@
+.manage-qr-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  height: 794px;
+}
+
+.logo img{
+  width: 72px;
+  height: 62px;
+}
+
+.qr-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+    width: 490px;
+    height: 730px;
+    border: 1px solid #EEEEEE;
+    opacity: 1;
+    gap: 24px;
+    border-radius: 16px;
+    border-width: 1px;
+    padding: 32px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: green;
+  margin-bottom: 1rem;
+}
+
+.logo span {
+  color: black;
+}
+
+.qr-image {
+  width: 426px;
+  height: 426px;
+}
+
+.upi-id {
+    margin-top: 24px;
+  font-family: Gilroy;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: #252525;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.user-name {
+  font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+color: #999999;
+line-height: 18px;
+letter-spacing: 0%;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.button-download{
+    font-family: Gilroy;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+color: #252525;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.download {
+ width: 204px;
+height: 56px;
+opacity: 1;
+gap: 4px;
+border-radius: 8px;
+padding-top: 16px;
+padding-right: 12px;
+padding-bottom: 16px;
+padding-left: 12px;
+background-color: #EEEEEE;
+
+}
+
+.share {
+  background-color: #d1f0d1;
+}
+
+.qr-list-section {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 32px 32px 32px 32px ;
+  border: 1px solid #EEEEEE;
+}
+
+.tabs {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  width: 426px;
+height: 50px;
+opacity: 1;
+border-radius: 8px;
+border-width: 1px;
+padding: 4px;
+border: 1px solid #42794A;
+}
+
+.tabs button {
+  padding: 0.5rem;
+  background: none;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+ .tabs .active {
+ width: 208px;
+height: 42px;
+opacity: 1;
+gap: 94px;
+border-radius: 4px;
+padding-top: 12px;
+padding-right: 16px;
+padding-bottom: 12px;
+padding-left: 16px;
+background-color: #42794A;
+font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+color: #ffffff;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: center;
+
+} 
+
+
+.qrcode-number{
+  font-family: Gilroy;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+color: #252525;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: left;
+
+}
+
+
+.qr-list {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.qr-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem;
+  border-bottom: 1px solid #EEEEEE;
+ 
+}
+
+.qr-item img {
+  width: 96px;
+  height: 96px;
+}
+
+.qr-title {
+  font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #252525;
+margin-bottom: 8px;
+
+}
+
+
+.terminal {
+  font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+color: #999999;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.request-btn {
+ width: 426px;
+height: 56px;
+opacity: 1;
+gap: 22px;
+border-radius: 12px;
+padding-top: 16px;
+padding-right: 24px;
+padding-bottom: 16px;
+padding-left: 24px;
+background-color: #42794A;
+font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+color: #ffffff;
+line-height: 100%;
+letter-spacing: 0%;
+border: none;
+
+}
+
+.button-alter{
+    width: 24px;
+    height: 24px;
+}
+
+
+.qrcode-title{
+  font-family: Gilroy;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+color: #252525;
+line-height: 38px;
+letter-spacing: 0%;
+    margin-bottom: 12px;
+    margin-top: -50px;
+}

@@ -1,0 +1,90 @@
+/* Sidebar container */
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: #45784a;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 10px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  border-radius: 16px;
+  border: 1px solid #42794A;
+}
+
+/* Menu list wrapper */
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;   
+  margin-top: 20px;
+}
+
+/* Menu item */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #94CA9C;
+  transition: 0.3s;
+  margin-bottom: 32px;
+  text-decoration: none;
+}
+
+.vector_icon{
+  margin-left: 80px;
+}
+
+.menu-item.active {
+  background: #ffffff;
+  color: #2f6b35;
+  font-weight: 600;
+  margin-bottom: 32px;
+}
+
+/* Icon */
+.icon {
+  font-size: 18px;
+}
+/* Dropdown Arrow */
+.arrow {
+  margin-left: auto;
+  font-size: 14px;
+}
+
+.bharat-container {
+  width: 250px;
+  height: 80px;
+  background: white;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: -12px; 
+  border: 1px solid #42794A;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item .icon {
+  filter: brightness(0) saturate(100%) invert(71%) sepia(27%) saturate(401%) hue-rotate(76deg) brightness(95%) contrast(95%);
+}
+
+.menu-item.active .icon {
+  filter: none; 
+}
+
+.logo-text img{
+  width: 86px;
+height: 34px;
+top: 778px;
+left: 77px;
+opacity: 1;
+}
+
+
